@@ -1,0 +1,61 @@
+﻿{
+  "cycleId": "week-06-2026",
+  "generatedAt": "2026-02-07T00:00:00Z",
+  "actions": {
+    "executed": [
+      {
+        "zoneId": "C3",
+        "zoneName": "Zone C3",
+        "resourceType": "mobile_scrubber",
+        "outcome": "executed",
+        "action": "Deploy Mobile scrubber",
+        "reason": "Incident reported: Industrial plume. AQI is Severe. Mobile scrubber selected because it is suitable for the dominant pollutant."
+      },
+      {
+        "zoneId": "A1",
+        "zoneName": "Zone A1",
+        "resourceType": "water_spray",
+        "outcome": "executed",
+        "action": "Deploy Water-spray unit",
+        "reason": "AQI is Very Poor. Water-spray unit selected because it is suitable for the dominant pollutant."
+      }
+    ],
+    "blocked": [
+      {
+        "zoneId": "C3",
+        "zoneName": "Zone C3",
+        "resourceType": "water_spray",
+        "outcome": "blocked",
+        "action": "Deploy Water-spray unit",
+        "reason": "Blocked for this cycle: Water supply is constrained for this zone."
+      }
+    ],
+    "deferred": [
+      {
+        "zoneId": "A1",
+        "zoneName": "Zone A1",
+        "resourceType": "mobile_scrubber",
+        "outcome": "deferred",
+        "action": "Deploy Mobile scrubber",
+        "reason": "Eligible but not allocated because higher-priority zones consumed available resources. This action can be reconsidered in a later cycle."
+      }
+    ]
+  },
+  "summary": {
+    "zoneOrder": ["C3", "A1", "B2"],
+    "resourceUsage": [
+      {
+        "resourceType": "mobile_scrubber",
+        "available": 1,
+        "used": 1,
+        "unused": 0
+      },
+      {
+        "resourceType": "water_spray",
+        "available": 1,
+        "used": 1,
+        "unused": 0
+      }
+    ]
+  }
+}

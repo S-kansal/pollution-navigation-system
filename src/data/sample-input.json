@@ -1,0 +1,76 @@
+{
+  "cycleId": "week-06-2026",
+  "snapshotAt": "2026-02-07T00:00:00Z",
+  "zones": [
+    {
+      "id": "A1",
+      "name": "Zone A1",
+      "aqiCategory": "very_poor",
+      "pm25Level": "high",
+      "pm10Level": "high",
+      "hotspotRecent": false,
+      "incident": null,
+      "criticalInfrastructure": false,
+      "access": "open",
+      "roadClearance": "clear",
+      "waterSupply": "normal",
+      "dominantPollutant": "pm10"
+    },
+    {
+      "id": "B2",
+      "name": "Zone B2",
+      "aqiCategory": "poor",
+      "pm25Level": "moderate",
+      "pm10Level": "moderate",
+      "hotspotRecent": false,
+      "incident": null,
+      "criticalInfrastructure": false,
+      "access": "no_access",
+      "roadClearance": "blocked",
+      "waterSupply": "normal",
+      "dominantPollutant": "mixed"
+    },
+    {
+      "id": "C3",
+      "name": "Zone C3",
+      "aqiCategory": "severe",
+      "pm25Level": "high",
+      "pm10Level": "moderate",
+      "hotspotRecent": false,
+      "incident": "Industrial plume",
+      "criticalInfrastructure": false,
+      "access": "open",
+      "roadClearance": "clear",
+      "waterSupply": "constrained",
+      "dominantPollutant": "pm25"
+    }
+  ],
+  "weather": {
+    "wind": "moderate",
+    "temperature": "normal",
+    "rain": "none"
+  },
+  "resources": [
+    {
+      "id": "MS-01",
+      "type": "mobile_scrubber",
+      "count": 1,
+      "status": "available",
+      "baseZoneId": "A1"
+    },
+    {
+      "id": "WS-01",
+      "type": "water_spray",
+      "count": 1,
+      "status": "available",
+      "baseZoneId": "C3"
+    }
+  ],
+  "constraints": {
+    "zoneHolds": [],
+    "resourceTypeHolds": []
+  },
+  "previousIssues": {
+    "C3": "deferred"
+  }
+}
